@@ -1,0 +1,36 @@
++++
+title = "Typography in Thailand is under appreciated"
++++
+
+# Typography in Thailand is under appreciated
+
+__DISCLAIMER__:  
+This blog is put together by my sole experience. Though, it is a topic that I might revisit later when I have researched and am well informed about typography in Thailand or globally in general.
+
+<hr />
+
+In Thailand, typography (in this blog, I will be talking mostly about digital typography --fonts--) is one of the most meticulous works that unfortunately gets heavily unnoticed. The majority of people just use whatever their Operating System or platform of choice (e.g. [Canva]()) provides.
+But these people may begrudge the pre-installed fonts such as Microsoft's Thai Font for looking "dull" and overly used. I myself used to loathe how [Tahoma]() and [Angsana New]() look. But after learning more about typography, I have come to love, respect and appreciate the efforts behind fonts I use everyday.
+
+Thai writing system is rather unique. Containing vowels that could be twice as big as a normal consonants, tone marks that rise above other characters that could be dangling as well. Which vastly differs from the computer standard: Latin writing system. 
+
+Take a look at this example.
+
+<div style="font-family: Tahoma, system-ui">
+
+> โดยที่ประชาชนแห่งสหประชาชาติได้ยืนยันอีกครั้งไว้ในกฎบัตรถึงศรัทธาในสิทธิมนุษยชนขั้นพื้นฐาน  
+
+> The quick brown fox jumps over the lazy dog.
+</div>
+
+For modern devices, it may be trivial to spot the difference other than that Thai script has significantly more characters to work with. But you need to take in to consideration that tone marks and some vowels are separate characters despite hanging above normal consonants. To input `ไก่` you have to input `ไ`, `ก` and the tone mark `อ่` with out the `อ`. Which is so tricky, that I couldn't show you it without `อ`. 
+
+The extended ASCII character sets, there exists characters with something similar, `ά`: Alpha with tonos. However, it is a distinct character. Unlike thai script that combine many combinations of tone marks and vowels. I don't know who or which institute developed how to combine these characters. So, huge applause to Unicode for just being amazing. 
+
+Korean script are similar to Thai script that a character is formed from several parts. See [this video](https://youtu.be/N5Fj3YVok6U?si=DaeK5UBebhhEL6PV) for an introduction to Unicode and Korean script.
+
+It may seem like it's unrelated to typography. But to make a character readable with a lot of characters packed in one, you'll have to make a custom glyph for certain combination so that the reader makes out what it is. Or design the vowels or tone marks work with every combination.
+
+
+
+[↑ Top](#)
